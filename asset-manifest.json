@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/abdullah-helmy/socialita.git/static/css/main.2b1d9267.css",
+    "main.js": "/abdullah-helmy/socialita.git/static/js/main.c4a4cfe6.js",
+    "static/js/453.d800cd9c.chunk.js": "/abdullah-helmy/socialita.git/static/js/453.d800cd9c.chunk.js",
+    "static/media/morning.mp4": "/abdullah-helmy/socialita.git/static/media/morning.7ac086daf85b53ef03d0.mp4",
+    "static/media/moonlight.mp4": "/abdullah-helmy/socialita.git/static/media/moonlight.ddd095f24822f10b52fd.mp4",
+    "static/media/coffee.mp4": "/abdullah-helmy/socialita.git/static/media/coffee.13aebcb7dab72bd4c545.mp4",
+    "static/media/sign in image.jpg": "/abdullah-helmy/socialita.git/static/media/sign in image.29dfc1deefbec10216f2.jpg",
+    "static/media/emily_cooking.mp4": "/abdullah-helmy/socialita.git/static/media/emily_cooking.2c92d01256c8f29e1b68.mp4",
+    "static/media/logo.png": "/abdullah-helmy/socialita.git/static/media/logo.d3c913d6f4de8e6b1e09.png",
+    "static/media/male avatar.jpg": "/abdullah-helmy/socialita.git/static/media/male avatar.b92771bdea4d8cf966f4.jpg",
+    "static/media/Michael Doe.jpg": "/abdullah-helmy/socialita.git/static/media/Michael Doe.e714b507052d5e842eeb.jpg",
+    "static/media/james_image.jpg": "/abdullah-helmy/socialita.git/static/media/james_image.c5b5932795b8154648ee.jpg",
+    "static/media/jake_workout.jpg": "/abdullah-helmy/socialita.git/static/media/jake_workout.49a13d0e2e4c6416b719.jpg",
+    "index.html": "/abdullah-helmy/socialita.git/index.html",
+    "main.2b1d9267.css.map": "/abdullah-helmy/socialita.git/static/css/main.2b1d9267.css.map",
+    "main.c4a4cfe6.js.map": "/abdullah-helmy/socialita.git/static/js/main.c4a4cfe6.js.map",
+    "453.d800cd9c.chunk.js.map": "/abdullah-helmy/socialita.git/static/js/453.d800cd9c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2b1d9267.css",
+    "static/js/main.c4a4cfe6.js"
+  ]
+}
